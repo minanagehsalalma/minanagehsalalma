@@ -40,7 +40,7 @@
 <!--SIGNAL_START-->
 ## Operational Snapshot
 
-> Auto-refreshed daily via GitHub Actions. Last refresh: 2026-12-05 15:32 UTC
+> Auto-refreshed daily via GitHub Actions. Last refresh: 2026-12-06 15:36 UTC
 
 <table>
   <tr>
